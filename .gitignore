@@ -1,0 +1,11 @@
+# Instructor-only material (solutions) — never published to students
+**/instructor/
+
+# Capstones (not published yet)
+**/capstone/
+
+
+03-monitoring-your-app
+04-grafana-dashboards
+05-alerts
+06-troubleshooting
