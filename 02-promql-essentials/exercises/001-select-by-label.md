@@ -10,7 +10,7 @@ Pick exactly the series you want with label matchers — the same idea as `kubec
 
 ## Tasks
 
-**1. (host)** One series per Pod in the cluster, from kube-state-metrics. Look at how many results there are (above the table):
+**1. (host)** In Prometheus, open **Query** — all the queries of this chapter run there. One series per Pod in the cluster, from kube-state-metrics. Look at how many results there are (above the table):
 
 ```promql
 kube_pod_info
